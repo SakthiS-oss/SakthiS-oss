@@ -31,7 +31,7 @@ A URL triage service that opens suspicious links in disposable, locked-down cont
 
 ---
 
-## 💼 Currently
+### 💼 Currently
 **DevOps Engineer · UMD App Dev Club (client: MITRE):** containerizing and designing AWS infrastructure for SCOUT, a cyber-policy platform, and building a RAG agent that maps global cyber policies by country and category.
 
 ---
