@@ -12,7 +12,7 @@
 
 ---
 
-## 🚀 Featured Projects
+### 🚀 Featured Projects
 
 ### 🧪 [Network Labs](https://github.com/SakthiS-oss/Network-Labs) · Linux × Networking × Cloud
 A RHEL 10 lab where one VM is the other's entire network (router, firewall, DHCP, DNS, NAT), extended into AWS over a site-to-site VPN. Each challenge breaks one piece on purpose and traces the failure with packet captures, kernel counters, and logs.
