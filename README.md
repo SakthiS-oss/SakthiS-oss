@@ -48,6 +48,10 @@ A URL triage service that opens suspicious links in disposable, locked-down cont
 
 ---
 
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=SakthiS-oss&layout=compact&theme=dracula&count_private=true&hide_progress=false" alt="Top Languages" />
+</p>
+
 ## 📫 Connect
 <p align="center">
   <a href="https://linkedin.com/in/sakthi-sadayappan">
